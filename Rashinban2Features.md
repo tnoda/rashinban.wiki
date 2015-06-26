@@ -5,5 +5,7 @@
   - Use `eval()` instead
 + [ ] `core.matrix`
 + [ ] Connection to a remote Rserve server instance
-+ [ ] Dataframes
++ [ ] Dataframes -- **canceled**
+  - REXP in Rserve does not support the `class` attribute.
+  - Use `eval()` instead
 + [ ] Factors
