@@ -8,4 +8,6 @@
 + [ ] Dataframes -- **canceled**
   - REXP in Rserve does not support the `class` attribute.
   - Use `eval()` instead
-+ [ ] Factors
++ [ ] Factors -- **canceled**
+  - REXP in Rserve does not support the `class` attribute.
+  - Currently no workaround
